@@ -1,0 +1,33 @@
+---
+title: 我这样获取async函数返回值，可行吗？
+date: '2022-04-22T03:22:11+08:00'
+excerpt: 我这样获取async函数返回值，不知道对不对？
+tags:
+  - async
+  - axios
+  - Javascript
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: get-the-return-value-of-async-function
+oldUrl: 'https://minuo.org/get-the-return-value-of-async-function/'
+commentCount: 0
+---
+我这样获取async函数返回值，不知道对不对？
+
+```
+const crawler = async (url) => {
+    const response = await axios.get(url);
+    if (response.status == 200) {
+        return response;
+    }
+}
+
+crawler(baseUrl)
+    .then(res => {
+        console.log(res.status);
+    }).catch((error) => {
+        console.error(error.message)
+    });
+```

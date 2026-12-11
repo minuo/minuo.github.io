@@ -1,0 +1,74 @@
+---
+title: '“Hello World”, 我的第一个Python程序'
+date: '2021-10-21T00:29:34+08:00'
+excerpt: 百度网盘里翻出了之前学习Python时的笔记，她竟然悄悄地在那沉睡了这么多年，整理一下发在这里见见光。
+tags:
+  - Python
+category: study-notes
+categoryName: Notes
+author: 米诺
+coverImage: /images/2021/627-python-study-hello-world-in-shell.webp
+slug: hello-world-my-first-python-code
+oldUrl: 'https://minuo.org/hello-world-my-first-python-code/'
+commentCount: 0
+---
+竟然在百度网盘里翻出了之前学习Python时的笔记，她竟然悄悄地在那沉睡了这么多年，整理一下发在这里见见光。
+
+## 前述
+
+为了学习Python，安装Python肯定是第一步，这个没什么好说的，我用的MacOS系统，根据官网教程搞起就行（Windows下没有试过），编辑器我使用的Visual Studio Code。
+
+综上，当下学习环境（MacOS + Python3 +Visual Studio Code）。
+
+为了方便学习过程中文件的管理，我新建了一个文件夹（python\_study)，未来肯定会有很多子文件夹，暂且如此。
+
+## [](#我的第一个python程序)我的第一个Python程序
+
+跟大多数情况一样，我想通过Python输出一个Hello World（既然大家都这么干，咱也这么来）。
+
+### [](#hello-world)Hello World
+
+使用python安装后自带的IDLE软件执行下面的命令，
+
+```python
+>>> 2+8
+10
+>>> 12>11
+True
+>>> print('Hello World')
+Hello World
+>>>
+```
+
+`>>>`是Python提示符，当输入`2+8`时，Python为我们计算出2+8的和为10，当我们输入`12>11`时，输出`True`，相当于我们问他12大于11对不对？
+
+我们通过Idle新建hello\_world.py (`python_study/day_01/hello_world.py`)，并输入以下代码
+
+```python
+#Prints the Words "Hello World"
+print ("Hello World")
+```
+
+编辑器里代码是彩色的，是为了更好的可读性，比如`#Prints the Words "Hello World"`是红色的，`print`是紫色的，`"Hello World"`是绿色的,他们在程序中的作用是不同的。`#`表示这一行是注释。`print`是函数，`"Hello World"`是字符串。
+
+```python
+# 这是一行注释
+# 这个注释程序运行时不执行
+```
+
+我们也可以用三个单引号`'''`进行多行注释
+
+```python
+'''
+这是一行注释
+这个注释程序运行时不执行
+'''
+```
+
+保存`hello_world.py`，点击 Run > Run Module(F5) 运行程序,返回类似如下结果：
+
+```python
+=========== RESTART: /Users/minuo/python_study/day_01/hello_world.py ===========
+Hello World
+>>> 
+```

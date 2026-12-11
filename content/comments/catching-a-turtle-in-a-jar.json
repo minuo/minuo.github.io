@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1004,
+    "parent": 0,
+    "author": "子痕",
+    "authorUrl": "https://blog.mzihen.com/",
+    "date": "2022-08-04T22:30:06+08:00",
+    "content": "说出来简单，要是做起来的，那真的很难。"
+  },
+  {
+    "id": 1005,
+    "parent": 1004,
+    "author": "minuo",
+    "authorUrl": "",
+    "date": "2022-08-05T00:05:43+08:00",
+    "content": "这波操作真是大智慧，只是我的格局太小，没看懂……"
+  }
+]

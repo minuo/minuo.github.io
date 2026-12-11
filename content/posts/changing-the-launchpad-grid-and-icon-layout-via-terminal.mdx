@@ -1,0 +1,36 @@
+---
+title: 通过终端更改 macOS 上的 Launchpad 图标数量
+date: '2021-11-22T01:37:59+08:00'
+excerpt: 一个修改MacOS系统默认启动台图标大小的方法（通过命令行操作），4条命令，想试试的朋友收藏备用。
+tags:
+  - Launchpad
+  - MacOS
+category: uncategorized
+categoryName: Others
+author: 米诺
+coverImage: /images/2021/690-change-launchpad-grid-layout-on-mac-via-terminal.webp
+slug: changing-the-launchpad-grid-and-icon-layout-via-terminal
+oldUrl: 'https://minuo.org/changing-the-launchpad-grid-and-icon-layout-via-terminal/'
+commentCount: 0
+---
+在MacOS上通过启动台来启动软件很便捷。但是默认的图标比较大，还得上手拔拉一下。
+
+这里有一个修改MacOS系统默认启动台图标大小的方法（通过命令行操作），4条命令，想试试的朋友收藏备用。
+
+1.设备图标行数为7行
+
+`$ defaults write com.apple.dock springboard-rows -int 7`
+
+2.设置图标列数为9列
+
+`$ defaults write com.apple.dock springboard-columns -int 9`
+
+3.重置、重新启动台
+
+`$ defaults write com.apple.dock ResetLaunchPad -bool true;killall Dock`
+
+4.恢复默认排列方式
+
+`$ defaults write com.apple.dock springboard-rows Default`  
+`$ defaults write com.apple.dock springboard-columns Default`  
+`$ killall Dock`

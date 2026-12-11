@@ -1,0 +1,26 @@
+---
+title: 'Node.js error: getaddrinfo ENOTFOUND localhost'
+date: '2022-11-17T15:57:59+08:00'
+excerpt: 我是在使用vite初始化react项目时遇到的问题 并通过修改Host文件解决的，记录一下。
+tags:
+  - Node.js
+  - Vite
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: node-js-error-getaddrinfo-enotfound-localhost
+oldUrl: 'https://minuo.org/node-js-error-getaddrinfo-enotfound-localhost/'
+commentCount: 0
+---
+我是在使用vite初始化react项目时遇到的问题
+
+并通过修改Host文件解决的，记录一下。
+
+```
+sudo nano /etc/hosts
+```
+
+```
+127.0.0.1 localhost
+```

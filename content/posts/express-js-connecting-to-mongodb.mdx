@@ -1,0 +1,35 @@
+---
+title: Express.js Connecting to MongoDB
+date: '2022-03-21T20:19:31+08:00'
+excerpt: '连接本地MongoDB:'
+tags:
+  - Express.js
+  - MongoDB
+  - Node.js
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: express-js-connecting-to-mongodb
+oldUrl: 'https://minuo.org/express-js-connecting-to-mongodb/'
+commentCount: 0
+---
+连接本地MongoDB:
+
+```
+// 1.安装mongoose模块
+npm install mongoose --save-dev
+
+// 2.在app.js中引入mongoose 模块
+var mongoose = require('mongoose')
+
+// 3.连接mongodb数据库
+var mongoDB = 'mongodb://127.0.0.1:27017/express-library';
+mongoose.connect(mongoDB, {
+  useNewUrlParser: true,
+  useUnifiedTopology: true
+});
+mongoose.Promise = global.Promise;
+var db = mongoose.connection;
+db.on('error', console.error.bind(console, 'MongoDB connection error:'));
+```

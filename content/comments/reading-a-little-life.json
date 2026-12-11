@@ -1,0 +1,34 @@
+[
+  {
+    "id": 2124,
+    "parent": 0,
+    "author": "老张博客",
+    "authorUrl": "https://laozhang.org",
+    "date": "2024-06-13T09:25:21+08:00",
+    "content": "无法选择出生环境，但是可以通过自己改变生活环境 。"
+  },
+  {
+    "id": 2126,
+    "parent": 0,
+    "author": "万有引力",
+    "authorUrl": "https://acevs.com/",
+    "date": "2024-06-13T11:18:34+08:00",
+    "content": "英雄不问出处。  \n现在公务员考试优先看第一个大学。  \n但是，失去了无限可能。  \n人才流向哪里，就代表的国家的未来在哪里。"
+  },
+  {
+    "id": 2130,
+    "parent": 2124,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-06-14T11:23:39+08:00",
+    "content": "嗯。当然要付出很大的努力。"
+  },
+  {
+    "id": 2131,
+    "parent": 2126,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-06-14T11:24:50+08:00",
+    "content": "对公务员的情况不了解呵。"
+  }
+]

@@ -1,0 +1,133 @@
+---
+title: WordPress函数：add\action（添加动作）用法
+date: '2024-05-17T10:38:59+08:00'
+excerpt: '将函数连接到指定action（动作）。 在Plugin API/Action Reference 上 \[…\]'
+tags:
+  - PHP
+  - Wordpress
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: wordpress-add_action
+oldUrl: 'https://minuo.org/wordpress-add_action/'
+commentCount: 5
+---
+将函数连接到指定action（动作）。
+
+在[Plugin API/Action Reference](http://codex.wordpress.org/Plugin_API/Action_Reference) 上查看动作hook列表。wordpress核心调用[do\_action()](http://codex.wordpress.org/Function_Reference/do_action) 时触发动作。
+
+## 用法：
+
+```
+<?php
+   add_action( $tag, $function_to_add, $priority,
+         $accepted_args );
+?> 
+```
+
+## 参数：
+
+**$tag**
+
+（字符串）（必填）$function\_to\_add  所挂载的动作（action）的名称。（在[Plugin API/Action Reference](http://codex.wordpress.org/Plugin_API/Action_Reference) 上查看动作hook列表）。也可以是一个主题或插件文件内部的一个动作，或者特定的标签“all”，这个函数将被所有的钩子（hooks）调用。
+
+默认值：None
+
+**$function\_to\_add**
+
+（回调）（必填）你希望挂载的函数的名称。注：在 [PHP“回调”类型文档中](http://us2.php.net/manual/en/language.pseudo-types.php#language.types.callback) 所罗列的字符串格式化的语法均可用。
+
+默认值：None
+
+**$priority**
+
+（整数）（可选）用于指定与特定的动作相关联的函数的执行顺序。数字越小，执行越早，具有相同优先级的函数在它们被添加到动作的顺序执行。
+
+默认值：10
+
+**$accepted\_args**
+
+（整数）（可选）挂钩函数所接受的参数数量。在 WordPress1.5.1 及以后的版本中，挂钩函数可以是调用do\_action() 或 apply\_filters()时设置的参数。例如，comment\_id\_not\_found动作将传递任何函数，若该函数将所请求的评论编号连接到该动作。
+
+默认值：1
+
+## 返回值
+
+（布尔）总是True。
+
+* * *
+
+## 示例：博客发表新内容时用电子邮件通知朋友：
+
+```
+function email_friends( $post_ID )  
+{
+   $friends = 'bob@example.org, susie@example.org';
+   wp_mail( $friends, "sally's blog updated", 'I just put something on my blog: http://blog.example.com' );
+ 
+   return $post_ID;
+}
+add_action( 'publish_post', 'email_friends' );
+```
+
+### 接受的参数
+
+挂钩函数可以选择接受从动作调用的参数，如果有任何要传递的话。在这个简单的例子中，echo\_comment\_id  函数需要 $comment\_id 参数，该参数将在 comment\_id\_not\_found 过滤钩子运行时通过 do\_action() 传递。
+
+```
+function echo_comment_id( $comment_id ) 
+{
+   echo 'Comment ID ' . $comment_id . ' could not be found';
+}
+add_action( 'comment_id_not_found', 'echo_comment_id', 10, 1 );
+```
+
+### 注释
+
+要找出一个动作的参数的ID和名称，只需搜索匹配 do\_action() 调用的代码库。举例来说，如果你挂载到’save\_post’，你会在 post.php 找到：
+
+```
+<?php do_action( 'save_post', $post_ID, $post ); ?>
+```
+
+你的 add\_action 调用将是这样：
+
+```
+<?php add_action( 'save_post', 'my_save_post', 10, 2 ); ?>
+```
+
+而且你的函数将是这样：
+
+```
+function my_save_post( $post_ID, $post )
+{
+   // do stuff here
+}
+```
+
+## 在一个类中使用 add\_action
+
+当你的插件或主题使用类来创建时，使用 add\_action 钩子，在类中添加 $this 和 函数名称 到你的 add\_action 回调，像这样：
+
+```
+class MyPluginClass
+{
+    public function __construct()
+    {
+         //add your actions to the constructor!
+         add_action( 'save_post', array( $this, 'myplugin_save_posts' ) );
+    }
+    
+    public function myplugin_save_posts()
+    {
+         //do stuff here...
+    }
+```
+
+## 源文件
+
+add\_action() 位于 wp-includes/plugin.php
+
+-   原文：[http://codex.wordpress.org/Function\_Reference/add\_action](http://codex.wordpress.org/Function_Reference/add_action)
+-   编译：倡萌@WordPress大学（[WordPress函数：add\_action](https://www.wpdaxue.com/add_action.html)）

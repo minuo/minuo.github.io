@@ -1,0 +1,90 @@
+[
+  {
+    "id": 9452,
+    "parent": 0,
+    "author": "老张博客",
+    "authorUrl": "https://laozhang.org",
+    "date": "2026-07-05T10:19:43+08:00",
+    "content": "仪式感满满呀"
+  },
+  {
+    "id": 9453,
+    "parent": 0,
+    "author": "小彦",
+    "authorUrl": "https://note-star.cn",
+    "date": "2026-07-05T11:06:27+08:00",
+    "content": "幼儿园 3 年也是一个很重要的经历，学会集体生活，适应环境，嘿嘿"
+  },
+  {
+    "id": 9454,
+    "parent": 9453,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2026-07-05T11:24:08+08:00",
+    "content": "培养基本的学习习惯和纪律意识，到一年级不至于啥也不知道。哈哈"
+  },
+  {
+    "id": 9455,
+    "parent": 9452,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2026-07-05T11:24:57+08:00",
+    "content": "幼儿园的老师们确实很会跟孩子沟通。"
+  },
+  {
+    "id": 9456,
+    "parent": 0,
+    "author": "acevs",
+    "authorUrl": "https://acevs.com/",
+    "date": "2026-07-05T17:39:57+08:00",
+    "content": "30个人一个班？不错。最近这边幼儿园，开始抢生源打广告了。有的幼儿园直接关门的感觉。前几年公办幼儿园，还得抽签托关系才能进。"
+  },
+  {
+    "id": 9458,
+    "parent": 9456,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2026-07-05T20:10:40+08:00",
+    "content": "嗯，班里人不多。"
+  },
+  {
+    "id": 9463,
+    "parent": 0,
+    "author": "土木坛子",
+    "authorUrl": "https://tumutanzi.com/",
+    "date": "2026-07-06T08:39:30+08:00",
+    "content": "人口出生下降，幼儿园的服务估计更好了。我们小时候都没有幼儿园的选择……"
+  },
+  {
+    "id": 9467,
+    "parent": 9463,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2026-07-06T19:57:30+08:00",
+    "content": "我小时候也没有上过幼儿园。现在的学生数量确实比较少。"
+  },
+  {
+    "id": 9506,
+    "parent": 0,
+    "author": "江博客",
+    "authorUrl": "https://www.lixuejiang.com/",
+    "date": "2026-07-10T18:48:49+08:00",
+    "content": "我家小宝一说他就掉眼泪，有什么招么？  \n这照片拍的好看"
+  },
+  {
+    "id": 9509,
+    "parent": 9506,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2026-07-10T19:21:31+08:00",
+    "content": "我家小宝也有这情况，  \n你是不是对小孩比较严格。"
+  },
+  {
+    "id": 9524,
+    "parent": 9454,
+    "author": "雅岚",
+    "authorUrl": "https://yalanart.com",
+    "date": "2026-07-11T17:44:41+08:00",
+    "content": "以前，小地方没办幼儿园，咱们都是直接上小学，走路去~~也不见得适应性、学习能力差多少"
+  }
+]

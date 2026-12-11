@@ -1,0 +1,45 @@
+---
+title: 以root身份运行Homebrew非常危险，不再受支持
+date: '2019-10-03T14:26:08+08:00'
+excerpt: '因为工作原因，近期重拾WordPress的相关工作，久未接触，而今发现Jetpack已如此强大，遂至Autom \[…\]'
+tags:
+  - homebrew
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: running-homebrew-as-root-is-extremely-dangerous-and-no-longer-supported
+oldUrl: >-
+  https://minuo.org/running-homebrew-as-root-is-extremely-dangerous-and-no-longer-supported/
+commentCount: 0
+---
+因为工作原因，近期重拾[WordPress](http://wordpress.org)的相关工作，久未接触，而今发现[Jetpack](https://github.com/Automattic/jetpack)已如此强大，遂至[Automattic](https://github.com/Automattic)一探究竟，然能力有限，耗时费力。
+
+本地环境中需要使用[Homebrew](https://brew.sh/)安装[yarn](https://yarn.bootcss.com/)，惯而采用`$sudo brew install yarn`进行安装，结果提示以下警告信息：
+
+> Error: Running Homebrew as root is extremely dangerous and no longer supported.As Homebrew does not drop privileges on installation you would be giving all build scripts full access to your system.
+
+> 错误：以root身份运行Homebrew非常危险，不再受支持。由于Homebrew不会放弃安装特权，因此您需要为所有的构建脚本提供对系统的完全访问权限。
+
+遂改为`$ brew install yarn`，然后出现如下提示：
+
+> Error: The following directories are not writable by your user:  
+> `/usr/local/share/man/man5`  
+> `/usr/local/share/man/man7`
+
+并给出了解决方案：
+
+-   为用户目录赋予相应的权限
+-   确保该用户具备写权限
+
+> You should change the ownership of these directories to your user.
+
+`$ sudo chown -R $(whoami) /usr/local/share/man/man5 /usr/local/share/man/man7`
+
+> And make sure that your user has write permission.
+
+`$ chmod u+w /usr/local/share/man/man5 /usr/local/share/man/man7`
+
+之后，再次运行`$ brew install yarn`命令,之后，[Homebrew](https://brew.sh/)完成更新并顺利安装[yarn](https://yarn.bootcss.com/)。
+
+以上为个人学习中遇到的些许问题，留存以备忘。

@@ -1,0 +1,31 @@
+---
+title: The unauthenticated git protocol on port 9418 is no longer supported
+date: '2022-04-05T23:50:30+08:00'
+excerpt: '问题解决： 参考文献 https://github.com/actions/checkout/issues/1 \[…\]'
+tags:
+  - Github
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: /images/2022/967-security-1200-630.webp
+slug: the-unauthenticated-git-protocol-on-port-9418-is-no-longer-supported
+oldUrl: >-
+  https://minuo.org/the-unauthenticated-git-protocol-on-port-9418-is-no-longer-supported/
+commentCount: 0
+---
+```
+fatal: 远程错误：The unauthenticated git protocol on port 9418 is no longer supported.
+Please see https://github.blog/2021-09-01-improving-git-protocol-security-github/ for more information.
+```
+
+问题解决：
+
+```
+git config --global url."https://github.com/".insteadOf git://github.com/
+```
+
+参考文献
+
+[https://github.com/actions/checkout/issues/14#issuecomment-523916396](https://github.com/actions/checkout/issues/14#issuecomment-523916396)
+
+I[mproving Git protocol security on GitHub](https://github.blog/2021-09-01-improving-git-protocol-security-github/)

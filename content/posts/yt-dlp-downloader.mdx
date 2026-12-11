@@ -1,0 +1,84 @@
+---
+title: yt-dlp downloader
+date: '2023-04-08T23:25:37+08:00'
+excerpt: >-
+  yt-dlp is a powerful tool for downloading videos and audio from various online
+  sources and is a popular choice among users who require a flexible and
+  customizab…
+tags:
+  - MacOS
+  - Python
+  - yt-dlp
+category: uncategorized
+categoryName: Others
+author: 米诺
+coverImage: ''
+slug: yt-dlp-downloader
+oldUrl: 'https://minuo.org/yt-dlp-downloader/'
+commentCount: 0
+---
+**yt-dlp** 是一个免费且开源的软件项目，用于从各种在线视频托管网站（如YouTube、Vimeo和Dailymotion）下载视频和音频。它是著名的 **YouTube-dl** 项目的一个分支，并提供了一些额外的功能和 bug 修复，这些功能和修复在原始项目中并不存在。
+
+yt-dlp 用 Python 编写，可以安装在各种操作系统上，例如 Windows、Linux 和 macOS。它可以通过命令行界面使用，并为用户提供许多选项来定制其下载，例如选择视频和音频质量、添加字幕和仅下载视频的特定部分。
+
+yt-dlp 的一个独特功能是它支持广泛的视频托管网站，包括一些 YouTube-dl 不支持的网站。它还定期更新其代码库，以确保与其支持的网站最新更改兼容。
+
+总的来说，yt-dlp 是一个强大的工具，可从各种在线源下载视频和音频，是那些需要灵活和可定制下载体验的用户的首选。
+
+## 下面是 yt-dlp 的基本用法：
+
+1.  **安装 yt-dlp**
+
+你可以在 yt-dlp 的 GitHub 页面上找到最新版本的代码，或者通过 pip 安装。如果你已经安装了 YouTube-DL，那么可以直接在命令行中运行以下命令来安装 yt-dlp：
+
+```
+pip install yt-dlp
+```
+
+2.  **下载视频或音频**
+
+使用 yt-dlp 下载视频或音频很简单。你只需要在命令行中输入以下命令：
+
+```
+yt-dlp [video/audio URL]
+```
+
+例如，要下载 YouTube 上的一首歌曲，你可以输入：
+
+```
+yt-dlp https://www.youtube.com/watch?v=dQw4w9WgXcQ
+```
+
+yt-dlp 将会自动选择最高质量的音频文件并下载。
+
+3.  **下载特定格式的视频或音频**
+
+如果你只想下载特定格式的视频或音频，可以使用 -f 选项来指定要下载的格式。例如，要下载 YouTube 上的一首歌曲的 MP3 版本，你可以输入以下命令：
+
+```
+yt-dlp -f bestaudio --extract-audio --audio-format mp3 https://www.youtube.com/watch?v=dQw4w9WgXcQ
+```
+
+这将会下载该视频的最佳音频，并将其转换为 MP3 格式。
+
+4.  **下载视频字幕**
+
+如果你想下载视频的字幕，可以使用 –write-sub 选项。例如，要下载一部电影的英文字幕，你可以输入以下命令：
+
+```
+yt-dlp --write-sub --sub-lang en https://www.youtube.com/watch?v=dQw4w9WgXcQ
+```
+
+yt-dlp 将会下载视频的英文字幕并保存为 SRT 文件。
+
+5.  **下载视频的播放列表**
+
+如果你想下载整个视频播放列表，可以使用 –yes-playlist 选项。例如，要下载一个 YouTube 播放列表中的所有视频，你可以输入以下命令：
+
+```
+yt-dlp --yes-playlist https://www.youtube.com/playlist?list=PLwiyx1dc3P2JR9N8gQaQN_BCvlSlap7re
+```
+
+yt-dlp 将会下载该播放列表中的所有视频。
+
+以上是 yt-dlp 的基本用法。如果你需要更多的选项和功能，请查看 yt-dlp 的官方文档。

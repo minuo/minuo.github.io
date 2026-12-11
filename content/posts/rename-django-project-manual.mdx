@@ -1,0 +1,40 @@
+---
+title: 修改Django的项目名称
+date: '2020-04-07T11:20:48+08:00'
+excerpt: '除了项目文件夹名称外还涉及另外几处，在此记录一下： Settings.py wsgi.py asgi.py m \[…\]'
+tags:
+  - django
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: rename-django-project-manual
+oldUrl: 'https://minuo.org/rename-django-project-manual/'
+commentCount: 0
+---
+除了项目文件夹名称外还涉及另外几处，在此记录一下：
+
+Settings.py
+
+```
+ROOT_URLCONF = 'old_project_name.urls'
+WSGI_APPLICATION = 'old_project_name.wsgi.application'
+```
+
+wsgi.py
+
+```
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'old_project_name.settings')
+```
+
+asgi.py
+
+```
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'old_project_name.settings')
+```
+
+manage.py
+
+```
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'crms.settings')
+```

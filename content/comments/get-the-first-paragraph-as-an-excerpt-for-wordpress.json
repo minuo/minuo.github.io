@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1886,
+    "parent": 0,
+    "author": "老宋",
+    "authorUrl": "https://hnsong.net",
+    "date": "2024-01-23T19:34:53+08:00",
+    "content": "哦哦，刚好用到……"
+  },
+  {
+    "id": 1891,
+    "parent": 1886,
+    "author": "minuo",
+    "authorUrl": "",
+    "date": "2024-01-24T22:26:27+08:00",
+    "content": "还好，我目前也在用。"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "migratedAt": "2026-12-10T17:47:55.803Z",
+  "posts": 197,
+  "pages": 5,
+  "categories": 7,
+  "tags": 196,
+  "comments": 282,
+  "media": 333,
+  "mediaDownloaded": 333,
+  "mediaRecovered": [
+    {
+      "id": 376,
+      "file": "/images/2021/376-IMG-20210507-163031-1-scaled-1.webp",
+      "reusedFromId": 375,
+      "reusedFromFile": "/images/2021/375-IMG-20210507-163031-scaled-1.webp",
+      "bytes": 207410,
+      "reason": "旧站原图与全部尺寸均 404，复用内容完全相同的重复上传附件"
+    }
+  ],
+  "mediaFailures": [],
+  "strayAssetFailures": [],
+  "note": "草稿、私密文章、阅读量等未公开字段不在 REST API 中，需要 WordPress 后台导出 XML 才能补齐。"
+}

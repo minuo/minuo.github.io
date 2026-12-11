@@ -1,0 +1,18 @@
+[
+  {
+    "id": 326,
+    "parent": 0,
+    "author": "子痕",
+    "authorUrl": "https://blog.mzihen.com/",
+    "date": "2021-10-22T00:24:30+08:00",
+    "content": "一直没认真去搞懂子文主题，看你这样弄的还蛮简单的。"
+  },
+  {
+    "id": 327,
+    "parent": 326,
+    "author": "minuo",
+    "authorUrl": "",
+    "date": "2021-10-24T00:11:31+08:00",
+    "content": "其实这个默认主题的速度是很不错的。"
+  }
+]

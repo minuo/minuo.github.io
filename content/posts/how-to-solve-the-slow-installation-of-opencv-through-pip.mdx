@@ -1,0 +1,25 @@
+---
+title: 如何解决opencv-python 安装缓慢问题
+date: '2023-01-30T16:55:11+08:00'
+excerpt: '在搭建开发环境的过程中，直接利用pip 安装，经常会出现下载缓慢或者time out的情况。 pip inst \[…\]'
+tags:
+  - Python
+  - Python Programming
+  - Shell
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: how-to-solve-the-slow-installation-of-opencv-through-pip
+oldUrl: 'https://minuo.org/how-to-solve-the-slow-installation-of-opencv-through-pip/'
+commentCount: 0
+---
+在搭建开发环境的过程中，直接利用`pip` 安装，经常会出现下载缓慢或者`time out`的情况。
+
+`pip install opencv-python`
+
+所以采用镜像安装，这里也可以指定其他源。
+
+```
+pip install opencv-python -i https://pypi.tuna.tsinghua.edu.cn/simple
+```

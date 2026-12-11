@@ -1,0 +1,90 @@
+[
+  {
+    "id": 2061,
+    "parent": 0,
+    "author": "夜未央",
+    "authorUrl": "https://www.savouer.com/",
+    "date": "2024-05-29T14:56:58+08:00",
+    "content": "感谢你的代码，问题已经解决了。"
+  },
+  {
+    "id": 2062,
+    "parent": 0,
+    "author": "万有引力",
+    "authorUrl": "https://acevs.com/",
+    "date": "2024-05-29T21:05:08+08:00",
+    "content": "字也svg 是不是也是密码的一种了。我猜。"
+  },
+  {
+    "id": 2064,
+    "parent": 0,
+    "author": "平安家属子痕",
+    "authorUrl": "https://blog.mzihen.com/",
+    "date": "2024-05-29T21:51:38+08:00",
+    "content": "连SVG也要支持，难道是做设计的？"
+  },
+  {
+    "id": 2065,
+    "parent": 2064,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-05-30T08:17:29+08:00",
+    "content": "试一试而已……"
+  },
+  {
+    "id": 2067,
+    "parent": 2062,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-05-30T08:19:25+08:00",
+    "content": "以前上学的时候，接触过很多种藏信息的手段。"
+  },
+  {
+    "id": 2068,
+    "parent": 2061,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-05-30T08:19:51+08:00",
+    "content": "好的。"
+  },
+  {
+    "id": 2069,
+    "parent": 0,
+    "author": "粽叶加米",
+    "authorUrl": "https://www.wordpace.com",
+    "date": "2024-05-30T08:58:14+08:00",
+    "content": "不过svg有一定风险。"
+  },
+  {
+    "id": 2070,
+    "parent": 2067,
+    "author": "万有引力",
+    "authorUrl": "https://acevs.com/",
+    "date": "2024-05-30T09:58:23+08:00",
+    "content": "什么专业课.还是兴趣"
+  },
+  {
+    "id": 2071,
+    "parent": 2070,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-05-30T10:00:42+08:00",
+    "content": "说是专业不就暴露了？所以我是自学的。"
+  },
+  {
+    "id": 2072,
+    "parent": 2069,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-05-30T10:08:19+08:00",
+    "content": "svg可以包含有效的HTML，那么就存在注入攻击的风险。\n\n这里有一篇文章解释了这些风险：  \n标题：SVG Security Risks – not just a scalable graphic  \n链接：https://www.securesystems.de/blog/svg-security-risks-not-just-a-scalable-graphic/"
+  },
+  {
+    "id": 2073,
+    "parent": 2071,
+    "author": "万有引力",
+    "authorUrl": "https://acevs.com/",
+    "date": "2024-05-30T10:22:10+08:00",
+    "content": "自学的强."
+  }
+]

@@ -1,0 +1,37 @@
+---
+title: 'Error:homebrew-core is a shallow clone'
+date: '2021-03-19T15:04:24+08:00'
+excerpt: 'Mac更新完系统后使用homebrew就报错： 解决方法:删除homebrew-core后更新即可'
+tags:
+  - homebrew
+  - MacOS
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: error-homebrew-core-is-a-shallow-clone
+oldUrl: 'https://minuo.org/error-homebrew-core-is-a-shallow-clone/'
+commentCount: 0
+---
+Mac更新完系统后使用homebrew就报错：
+
+Error:
+  homebrew-core is a shallow clone.
+  homebrew-cask is a shallow clone.
+To \`brew update\`, first run:
+  git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
+  git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-cask fetch --unshallow
+These commands may take a few minutes to run due to the large size of the repositories.
+This restriction has been made on GitHub's request because updating shallow
+clones is an extremely expensive operation due to the tree layout and traffic of
+Homebrew/homebrew-core and Homebrew/homebrew-cask. We don't do this for you
+automatically to avoid repeatedly performing an expensive unshallow operation in
+CI systems (which should instead be fixed to not use shallow clones). Sorry for
+the inconvenience!
+Failed during: /usr/local/bin/brew update --force --quiet
+
+解决方法:删除homebrew-core后更新即可
+
+cd /usr/local/Homebrew/Library/Taps/homebrew
+rm -rf homebrew-core
+brew upgrade

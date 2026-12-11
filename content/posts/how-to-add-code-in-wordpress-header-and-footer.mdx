@@ -1,0 +1,46 @@
+---
+title: 如何在 WordPress 页眉和页脚中添加代码
+date: '2022-05-12T02:53:44+08:00'
+excerpt: '在设计 WordPress 网站时，有时您需要在 WordPress 页眉或页脚中使用一些代码片段（如用于 G \[…\]'
+tags:
+  - Wordpress
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: how-to-add-code-in-wordpress-header-and-footer
+oldUrl: 'https://minuo.org/how-to-add-code-in-wordpress-header-and-footer/'
+commentCount: 0
+---
+在设计 WordPress 网站时，有时您需要在 WordPress 页眉或页脚中使用一些代码片段（如用于 Google Analytics 跟踪的脚本、广告脚本）。
+
+虽然有些主题提供此功能，但我仍然不建议您使用主题控制面板在页眉和页脚中添加代码。
+
+因为，如果您使用的是主题控制面板，则无法在不丢失页脚和页眉代码的情况下自由切换到另一个主题。所以，基本上，如果你切换到另一个主题，你必须再次设置页眉和页脚代码。
+
+但是其他不提供在 WordPress 页眉和页脚中添加代码的功能的主题呢？如果您的 WordPress 主题或框架不支持此类功能。
+
+您可能希望在 WordPress 页眉和页脚中添加以下一种或多种类型的代码。
+
+-   谷歌分析跟踪代码。
+-   站点安全验证码。
+-   网站管理员工具验证元标记。
+-   Bing、Alexa、Yandex 等的验证码。
+-   架构标记。
+-   任何其他脚本或代码。
+
+* * *
+
+我一般会通过2种途径，
+
+-   直接改主题文件的`header.php` ，`footer.php`，`function.php`（如果不经常换主题这个可用）；
+-   自己做一个插件，或者使用现有的插件。
+
+```
+function technumero_dns_prefetch() {
+echo '<meta http-equiv="x-dns-prefetch-control" content="on">
+<link rel="preload" href="https://yourdomain.com">
+<link rel="dns-prefetch" href="https://yourdomain.com">';
+}
+add_action('wp_head', 'technumero_dns_prefetch', 0);
+```

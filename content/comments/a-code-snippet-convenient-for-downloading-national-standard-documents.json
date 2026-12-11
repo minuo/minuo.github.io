@@ -1,0 +1,26 @@
+[
+  {
+    "id": 2092,
+    "parent": 0,
+    "author": "刘郎",
+    "authorUrl": "https://yjvc.cn/",
+    "date": "2024-06-05T07:02:07+08:00",
+    "content": "还可以这么实现？这可是我的刚需呀?"
+  },
+  {
+    "id": 2096,
+    "parent": 2092,
+    "author": "Minuo.St",
+    "authorUrl": "",
+    "date": "2024-06-06T08:19:58+08:00",
+    "content": "这个方法现在已经不适用了。"
+  },
+  {
+    "id": 2098,
+    "parent": 2096,
+    "author": "刘郎",
+    "authorUrl": "https://yjvc.cn/",
+    "date": "2024-06-06T08:20:57+08:00",
+    "content": "嗯哼"
+  }
+]

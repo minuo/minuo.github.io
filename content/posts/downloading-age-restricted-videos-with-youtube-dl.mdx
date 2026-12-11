@@ -1,0 +1,40 @@
+---
+title: Downloading Age Restricted Videos With Youtube-DL
+date: '2021-08-25T11:27:28+08:00'
+excerpt: 'yt-dlp is a fork from the now troubled youtub \[…\]'
+tags:
+  - youtube
+  - youtube-dl
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: downloading-age-restricted-videos-with-youtube-dl
+oldUrl: 'https://minuo.org/downloading-age-restricted-videos-with-youtube-dl/'
+commentCount: 0
+---
+**[yt-dlp](https://github.com/yt-dlp/yt-dlp) is a fork from the now troubled [youtube-dl](https://youtube-dl.org/), the best part about yt-dlp aside from being actively maintained is that it follows similar commands to youtube-dl.**
+
+* * *
+
+Recently I wanted to download a YouTube video using YouTube-DL, but received the following error message:
+
+```
+WARNING: Unable to download video info webpage: HTTP Error 410: Gone
+ERROR: Sign in to confirm your age
+This video may be inappropriate for some users.
+```
+
+Although I disagree strongly with YouTube’s increasing habit of haphazardly applying age restrictions on videos, I still wanted a local copy of the video.
+
+The solution is to pass a cookie to YouTube as part of the download process in YouTube-DL. I was able to accomplish that with the following steps.
+
+1.  I installed the [Get Cookies](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid) extension in Chrome. This extension allows users to export cookies for a site as a text file.
+2.  I then visited YouTube.com, while I was logged in, and clicked on the Get  
+    Cookies icon. Then I clicked on the “Export” button to download my YouTube cookies as a text file.
+3.  This created a youtube.com\_cookies.txt file that I then copied into the YouTube-DL directory on my laptop.
+4.  Finally I ran the following command in YouTube-DL to pass the cookie to YouTube and download the video:
+
+```
+youtube-dl -f bestvideo+bestaudio --merge-output-format mkv --all-subs --cookies youtube_com.txt [YouTube URL]
+```

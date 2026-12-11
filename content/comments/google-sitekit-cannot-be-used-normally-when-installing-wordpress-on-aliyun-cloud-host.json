@@ -1,0 +1,34 @@
+[
+  {
+    "id": 309,
+    "parent": 0,
+    "author": "Devin",
+    "authorUrl": "http://lordlam.com",
+    "date": "2021-05-11T15:44:01+08:00",
+    "content": "那是不是就意味着，如果继续使用阿里云虚拟服务器就无法使用site kit 这个插件了吗？"
+  },
+  {
+    "id": 310,
+    "parent": 309,
+    "author": "minuo",
+    "authorUrl": "",
+    "date": "2021-05-12T00:27:18+08:00",
+    "content": "目前我那个服务器上的站点未使用这个服务，也还没有问阿里云客服。"
+  },
+  {
+    "id": 311,
+    "parent": 310,
+    "author": "Devin",
+    "authorUrl": "http://lordlam.com",
+    "date": "2021-05-12T12:39:18+08:00",
+    "content": "客服确认无法使用了"
+  },
+  {
+    "id": 312,
+    "parent": 311,
+    "author": "minuo",
+    "authorUrl": "",
+    "date": "2021-05-17T02:34:27+08:00",
+    "content": "做外贸站还是不要用国内服务器。"
+  }
+]

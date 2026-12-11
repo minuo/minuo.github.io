@@ -1,0 +1,34 @@
+---
+title: 解决 MacOS一直出现“ss-netconfig正在尝试修改网络配置”的弹窗
+date: '2023-11-09T23:21:22+08:00'
+excerpt: '最近对系统做了一次深度的清理，一直会出现“ss-netconfig正在尝试修改网络配置”的弹窗。 判断是由sh \[…\]'
+tags:
+  - Macbook
+  - MacOS
+  - ss-netconfig
+category: study-notes
+categoryName: Notes
+author: 米诺
+coverImage: ''
+slug: >-
+  solve-the-problem-that-ss-netconfig-is-trying-to-modify-the-network-configuration-pop-up-window-keeps-appearing-on-macos
+oldUrl: >-
+  https://minuo.org/solve-the-problem-that-ss-netconfig-is-trying-to-modify-the-network-configuration-pop-up-window-keeps-appearing-on-macos/
+commentCount: 0
+---
+最近对系统做了一次深度的清理，一直会出现“ss-netconfig正在尝试修改网络配置”的弹窗。
+
+判断是由shadowsocksX引起的。卸载重装该软件仍无法解决。
+
+后通过下面的方法解决了；
+
+**终端命令**
+
+```
+# 进入软件包的Resources目录
+$ cd /Applications/ShadowsocksX.app/Contents/Resources/
+# 执行下面的命令
+$ sh install_netconfig.sh
+```
+
+我是通过上面的方法解决的，如果您也遇到类似问题，不妨一试

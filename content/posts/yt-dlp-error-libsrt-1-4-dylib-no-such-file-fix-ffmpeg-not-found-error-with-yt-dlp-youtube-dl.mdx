@@ -1,0 +1,32 @@
+---
+title: >-
+  系统升级后，Yt-dlp提示错误:’libsrt.1.4.dylib’ (no such file) ffmpeg not found error with
+  yt-dlp & youtube-dl
+date: '2023-01-12T02:54:57+08:00'
+excerpt: 使用以下命令重新安装ffmpeg：
+tags:
+  - ffmpeg
+  - MacOS
+  - Monterey
+  - youtube-dl
+  - yt-dlp
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: >-
+  /images/2023/1322-fix-the-ffmpeg-not-found-error-with-youtube-dl-and-yt-dlp.webp
+slug: >-
+  yt-dlp-error-libsrt-1-4-dylib-no-such-file-fix-ffmpeg-not-found-error-with-yt-dlp-youtube-dl
+oldUrl: >-
+  https://minuo.org/yt-dlp-error-libsrt-1-4-dylib-no-such-file-fix-ffmpeg-not-found-error-with-yt-dlp-youtube-dl/
+commentCount: 0
+---
+```
+ERROR: Postprocessing:   Reason: tried: '/usr/local/opt/srt/lib/libsrt.1.4.dylib' (no such file), '/usr/local/lib/libsrt.1.4.dylib' (no such file), '/usr/lib/libsrt.1.4.dylib' (no such file), '/usr/local/Cellar/srt/1.5.1/lib/libsrt.1.4.dylib' (no such file), '/usr/local/lib/libsrt.1.4.dylib' (no such file), '/usr/lib/libsrt.1.4.dylib' (no such file)
+```
+
+使用以下命令重新安装ffmpeg：
+
+```
+brew install ffmpeg
+```

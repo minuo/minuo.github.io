@@ -1,0 +1,33 @@
+---
+title: Python中使用enumerate函数跟踪当前项的序号
+date: '2022-05-30T00:28:00+08:00'
+excerpt: '有时候我们可能想跟踪使用当前迭代项的序号，通常的做法可能是这样的： 实际上，Python 内建了一个函数(en \[…\]'
+tags:
+  - Python
+  - Python Programming
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: use-the-enumerate-function-to-track-the-sequence-number-of-the-current-item
+oldUrl: >-
+  https://minuo.org/use-the-enumerate-function-to-track-the-sequence-number-of-the-current-item/
+commentCount: 0
+---
+有时候我们可能想跟踪使用当前迭代项的序号，通常的做法可能是这样的：
+
+```
+i=0
+for value in collection:
+   # do something with value
+   i += 1
+```
+
+实际上，Python 内建了一个函数(enumrate)可以返回一个(i, value)的元组序列:
+
+```
+for i, value in enumerate(collection):
+   # do something with value
+```
+
+省事多了……

@@ -1,0 +1,30 @@
+---
+title: 如何通过包管理工具将Node.JS更新到最新版本（OSX）
+date: '2021-03-05T07:31:02+08:00'
+excerpt: 'Node.Js很快受到欢迎，已成为开发人员最喜欢的语言，用于开发Rest API和构建高扩展性应用程序。 以下 \[…\]'
+tags:
+  - How to
+  - Javascript
+  - Node.js
+  - NPM
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: how-to-update-node-js-to-latest-version-osx-using-a-package-manager
+oldUrl: >-
+  https://minuo.org/how-to-update-node-js-to-latest-version-osx-using-a-package-manager/
+commentCount: 0
+---
+Node.Js很快受到欢迎，已成为开发人员最喜欢的语言，用于开发Rest API和构建高扩展性应用程序。
+
+以下是在Mac Osx上将Node.JS更新到最新版本的笔记：
+
+1.  使用`npm -v`检查已安装npm的版本；
+2.  使用`npm install npm@latest -g`将其更新为最新版本；
+3.  使用`npm -v`检查当前npm的版本；
+4.  使用`node -v`检查 node 的当前版本；
+5.  运行`sudo npm cache clean -f`代码以清除npm的缓存；
+6.  要更新Node，需要npm的便捷n模块。使用命令`sudo npm install -g n`安装n模块；
+7.  使用命令`sudo n stable`安装最新的稳定版本的Node（要安装最新发布的版本，请使用`n latest`。或者，您可以运行`n ＃.＃.＃`以获取特定的Node版本）；
+8.  使用`node -v`检查 node 的当前版本。

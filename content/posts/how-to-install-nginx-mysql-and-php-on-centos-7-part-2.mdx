@@ -1,0 +1,73 @@
+---
+title: 如何手动在CentOS 7 上部署LNMP环境（安装Nginx+MySQL+PHP）
+date: '2019-10-15T14:58:50+08:00'
+excerpt: '接上文，今天是第3天，凭着印象继续巩固部署流程。 回顾三个步骤 安装Nginx 1.12.2 安装MySQL \[…\]'
+tags:
+  - CentOS
+  - LNMP
+  - Nginx
+category: programming
+categoryName: Coding
+author: 米诺
+coverImage: ''
+slug: how-to-install-nginx-mysql-and-php-on-centos-7-part-2
+oldUrl: 'https://minuo.org/how-to-install-nginx-mysql-and-php-on-centos-7-part-2/'
+commentCount: 0
+---
+接上文，今天是第3天，凭着印象继续巩固部署流程。
+
+## 回顾三个步骤
+
+-   安装Nginx 1.12.2
+-   安装MySQL 5.7
+-   安装PHP 7.0.33
+
+想想后面那么长的命令还是有点毛……
+
+## 安装Nginx
+
+1.运行命令`` `yum -y install nginx` ``安装Nginx。
+
+2.运行命令`nginx -v`，查看所安装Nginx的版本号
+
+3.返回结果为`nginx version: nginx/1.12.2`说明安装成功
+
+## 安装MySQL
+
+1.更新 yum 源。
+
+```
+rpm -Uvh  http://dev.mysql.com/get/mysql57-community-release-el7-9.noarch.rpm
+```
+
+2.运行命令`yum -y install mysql-community-server`安装MySQL。
+
+3.运行命令`mysql -V`，查看所安装MySQL版本号
+
+4\. 返回`mysql Ver 14.14 Distrib 5.7.28, for Linux (x86_64) using EditLine wrapper`表明安装成功。
+
+## 安装PHP
+
+1.更新 yum 源（命令还是拷贝的）
+
+```
+# yum install -y http://dl.iuscommunity.org/pub/ius/stable/CentOS/7/x86_64/ius-release-1.0-15.ius.centos7.noarch.rpm
+# rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
+```
+
+2.安装PHP
+
+```
+yum -y install php70w-devel php70w.x86_64 php70w-cli.x86_64 php70w-common.x86_64 php70w-gd.x86_64 php70w-ldap.x86_64 php70w-mbstring.x86_64 php70w-mcrypt.x86_64  php70w-pdo.x86_64   php70w-mysqlnd  php70w-fpm php70w-opcache php70w-pecl-redis php70w-pecl-mongo
+```
+
+3.运行命令`php -v`，查看安装的PHP版本信息，返回如下说明安装成功。
+
+```
+PHP 7.0.33 (cli) (built: Dec  6 2018 22:30:44) ( NTS )
+Copyright (c) 1997-2017 The PHP Group
+Zend Engine v3.0.0, Copyright (c) 1998-2017 Zend Technologies
+     with Zend OPcache v7.0.33, Copyright (c) 1999-2017, by Zend Technologies
+```
+
+这样算是把三个安装步骤回顾一遍，配置后续继续吧。

@@ -1,0 +1,45 @@
+---
+title: 数学思维：求阴影部分面积
+date: '2023-03-09T23:49:29+08:00'
+excerpt: '都这年龄了突然对这来了兴趣。看图学画形，咋解？ 这个图算不算扇形呢？所以扇形的定义是什么？ 扇形（Circul \[…\]'
+tags:
+  - Math
+  - 数学
+  - 数学思维
+category: knowledge
+categoryName: Knowledge
+author: 米诺
+coverImage: /images/2023/1467-Find-shadow-area-original-1.webp
+slug: find-the-area-of-the-shaded-part
+oldUrl: 'https://minuo.org/find-the-area-of-the-shaded-part/'
+commentCount: 0
+---
+都这年龄了突然对这来了兴趣。看图学画形，咋解？
+
+![](/images/2023/1467-Find-shadow-area-original-1.webp)
+
+*求阴影部分面积*
+
+这个图算不算扇形呢？所以扇形的定义是什么？
+
+**扇形**（Circular sector）指**圆**上被两条**半径**和半径所截之一段**弧**所围成的图形。因形状如一把扇子而得名。
+
+为了让题目更严谨些，加点参数。
+
+![](/images/2023/1471-find-the-area-of-the-shaded-part-01.webp)
+
+*加点限定*
+
+假定这个条件满足了扇形的定义。连接A和D，添加一条辅助线AD
+
+![](/images/2023/1472-find-the-area-of-the-shaded-part-02.webp)
+
+*添加辅助线AD*
+
+那么下一步是不是应该试着求证∠CAD=60°？
+
+如果AB=BC，AC=AD, 且DB垂直为AC，则△ABC为等边三角形，则∠CAD=60°。**这种判定严谨吗？**
+
+那么得出:
+
+S阴影面积 = S△ABD + S扇形DAE – S小扇形

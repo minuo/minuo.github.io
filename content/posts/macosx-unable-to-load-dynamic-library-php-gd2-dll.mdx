@@ -1,0 +1,22 @@
+---
+title: Mac OSX “Unable to load dynamic library ‘php\gd2.dll”
+date: '2019-12-11T15:20:56+08:00'
+excerpt: Mac更新后出现如下错误： 没找到解决方案，直接在php.ini中注释掉这些行，不影响PHP正常运行。
+tags:
+  - MacOS
+category: uncategorized
+categoryName: Others
+author: 米诺
+coverImage: >-
+  /images/2019/358-php-error-is-not-prompted-in-the-mac-environment-scaled-1.webp
+slug: macosx-unable-to-load-dynamic-library-php-gd2-dll
+oldUrl: 'https://minuo.org/macosx-unable-to-load-dynamic-library-php-gd2-dll/'
+commentCount: 0
+---
+Mac更新后出现如下错误：
+
+```bash
+PHP Startup: Unable to load dynamic library 'php_gd2.dll' (tried: /usr/lib/php/extensions/no-debug-non-zts-20180731/php_gd2.dll (dlopen(/usr/lib/php/extensions/no-debug-non-zts-20180731/php_gd2.dll, 0x0009): dlopen(): file not found: /usr/lib/php/extensions/no-debug-non-zts-20180731/php_gd2.dll), /usr/lib/php/extensions/no-debug-non-zts-20180731/php_gd2.dll.so (dlopen(/usr/lib/php/extensions/no-debug-non-zts-20180731/php_gd2.dll.so, 0x0009): dlopen(): file not found: /usr/lib/php/extensions/no-debug-non-zts-20180731/php_gd2.dll.so)) in Unknown on line 0
+```
+
+没找到解决方案，直接在`php.ini`中注释掉这些行，不影响PHP正常运行。

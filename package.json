@@ -1,0 +1,35 @@
+{
+  "name": "minuo-blog",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "migrate": "node scripts/migrate.mjs",
+    "post:new": "node scripts/post.mjs new",
+    "post:list": "node scripts/post.mjs list",
+    "post:show": "node scripts/post.mjs show",
+    "post:edit": "node scripts/post.mjs edit",
+    "post:rename": "node scripts/post.mjs rename",
+    "post:delete": "node scripts/post.mjs delete",
+    "post:sync": "node scripts/post.mjs sync"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "next": "^14.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "rehype-highlight": "^7.0.0",
+    "remark-gfm": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "turndown": "^7.1.2",
+    "typescript": "^5.4.0"
+  }
+}

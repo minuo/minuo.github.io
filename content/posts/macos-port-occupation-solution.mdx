@@ -1,0 +1,21 @@
+---
+title: mac端口占用解决方案
+date: '2019-12-16T15:08:31+08:00'
+excerpt: '打开Mac的命令终端,输入sudo lsof -i:端口号 。例如：sudo lsof -i:8080 。然后 \[…\]'
+tags: []
+category: uncategorized
+categoryName: Others
+author: 米诺
+coverImage: ''
+slug: macos-port-occupation-solution
+oldUrl: 'https://minuo.org/macos-port-occupation-solution/'
+commentCount: 0
+---
+打开Mac的命令终端,输入sudo lsof -i:端口号 。例如：sudo lsof -i:8080 。然后查看对应的pid！
+
+-   方案一：按下f4，找到［活动监视器］这个应用，此应用为电脑自带，然后根据pid结束掉进程即可。
+-   方案二：直接输入命令sudo kill -9 pid号，结束掉相应的进程！
+
+## 知识扩展
+
+[An A-Z Index of the](https://ss64.com/osx/) **[Apple macOS](https://ss64.com/osx/)** [command line (macOS bash)](https://ss64.com/osx/)
