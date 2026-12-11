@@ -428,21 +428,37 @@ a:hover {
   font-size: 0.8rem;
 }
 
-.giscus-section {
+.twikoo-section {
   margin-top: 2rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
 }
 
-.giscus-section h3 {
+.twikoo-section h3 {
   font-size: 1.15rem;
 }
 
-.giscus-placeholder {
+.twikoo-placeholder {
   padding: 1rem;
   border: 1px dashed var(--border);
   border-radius: 10px;
   text-align: center;
+}
+
+.twikoo-error {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+/* Twikoo 深色模式：脚本读取 [data-theme=dark] 自动套用暗色，这里补齐输入区配色。 */
+.twikoo :is(input, textarea) {
+  color: var(--foreground);
+  background: var(--surface);
+  border-color: var(--border);
+}
+
+.twikoo-container {
+  min-height: 8rem;
 }
 
 .site-footer {

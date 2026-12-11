@@ -1,5 +1,5 @@
-// 评论区：旧站历史评论静态展示，新评论走 Giscus（配置后自动出现）。
-import Giscus from "./Giscus";
+// 评论区：旧站历史评论静态展示，新评论走 Twikoo（配置后自动出现）。
+import Twikoo from "./Twikoo";
 import type { SiteComment } from "@/lib/comments";
 
 function formatCommentDate(date: string) {
@@ -38,9 +38,9 @@ export default function Comments({ comments }: { comments: SiteComment[] }) {
         </ol>
       )}
       <p className="muted comment-note">以上为旧站迁移保存的历史评论。</p>
-      <div className="giscus-section">
+      <div className="twikoo-section">
         <h3>发表新评论</h3>
-        <Giscus />
+        <Twikoo />
       </div>
     </section>
   );
